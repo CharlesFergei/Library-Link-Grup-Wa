@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T04:51:04.733Z",
-  "total": 144,
+  "updatedAt": "2026-11-28T20:13:23.132Z",
+  "total": 145,
   "links": [
     {
       "code": "HC0gVV1YgFB760fF7M0gNG",
@@ -1297,6 +1297,15 @@
       "sourceType": "web-submit",
       "submittedBy": "ghofuralhafiz@gmail.com",
       "capturedAt": "2026-11-28T04:51:04.733Z"
+    },
+    {
+      "code": "JUCrCqtNMCXJXDyaWIn7f6",
+      "url": "https://chat.whatsapp.com/JUCrCqtNMCXJXDyaWIn7f6",
+      "groupName": ".",
+      "category": "uncategorized",
+      "sourceType": "web-submit",
+      "submittedBy": "paisal",
+      "capturedAt": "2026-11-28T20:13:23.132Z"
     }
   ]
 }
