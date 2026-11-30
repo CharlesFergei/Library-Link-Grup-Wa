@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T20:13:23.132Z",
-  "total": 145,
+  "updatedAt": "2026-11-30T20:15:24.398Z",
+  "total": 146,
   "links": [
     {
       "code": "HC0gVV1YgFB760fF7M0gNG",
@@ -1306,6 +1306,15 @@
       "sourceType": "web-submit",
       "submittedBy": "paisal",
       "capturedAt": "2026-11-28T20:13:23.132Z"
+    },
+    {
+      "code": "KNQlJDYHZjN2D8KBbk8DuD",
+      "url": "https://chat.whatsapp.com/KNQlJDYHZjN2D8KBbk8DuD",
+      "groupName": "𝐏𝐑𝐄𝐌𝐀𝐍 𝐑𝐄𝐍𝐊/𝐂𝐋 𝐄𝐗 500+⚡",
+      "category": "uncategorized",
+      "sourceType": "web-submit",
+      "submittedBy": "mikasukaduren",
+      "capturedAt": "2026-11-30T20:15:24.398Z"
     }
   ]
 }
