@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T23:33:33.548Z",
-  "total": 147,
+  "updatedAt": "2026-12-04T08:45:07.954Z",
+  "total": 148,
   "links": [
     {
       "code": "HC0gVV1YgFB760fF7M0gNG",
@@ -1324,6 +1324,15 @@
       "sourceType": "web-submit",
       "submittedBy": "QUOW",
       "capturedAt": "2026-12-02T23:33:33.548Z"
+    },
+    {
+      "code": "G9oWiYGYvh1IrqdcMEZiaT",
+      "url": "https://chat.whatsapp.com/G9oWiYGYvh1IrqdcMEZiaT",
+      "groupName": "GB II JUAL & BELI GRUP II KYZENN",
+      "category": "jb",
+      "sourceType": "web-submit",
+      "submittedBy": "Kyzenn",
+      "capturedAt": "2026-12-04T08:45:07.954Z"
     }
   ]
 }
