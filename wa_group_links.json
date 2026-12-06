@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T08:45:07.954Z",
-  "total": 148,
+  "updatedAt": "2026-12-06T15:16:51.980Z",
+  "total": 149,
   "links": [
     {
       "code": "HC0gVV1YgFB760fF7M0gNG",
@@ -1333,6 +1333,15 @@
       "sourceType": "web-submit",
       "submittedBy": "Kyzenn",
       "capturedAt": "2026-12-04T08:45:07.954Z"
+    },
+    {
+      "code": "Kv378WuohIYJGbyTuefMaH",
+      "url": "https://chat.whatsapp.com/Kv378WuohIYJGbyTuefMaH",
+      "groupName": "Gb optes habibi",
+      "category": "marga",
+      "sourceType": "web-submit",
+      "submittedBy": "kaizen12",
+      "capturedAt": "2026-12-06T15:16:51.980Z"
     }
   ]
 }
