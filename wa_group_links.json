@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T06:00:41.039Z",
-  "total": 152,
+  "updatedAt": "2026-12-23T01:45:17.715Z",
+  "total": 153,
   "links": [
     {
       "code": "HC0gVV1YgFB760fF7M0gNG",
@@ -1369,6 +1369,15 @@
       "sourceType": "web-submit",
       "submittedBy": "alvinstr",
       "capturedAt": "2026-12-21T06:00:41.039Z"
+    },
+    {
+      "code": "F5hbweRPuOKGTMBmUjNPzn",
+      "url": "https://chat.whatsapp.com/F5hbweRPuOKGTMBmUjNPzn",
+      "groupName": "𝐆𝐑𝐔𝐏 𝐁𝐄𝐁𝐀𝐒 𝐒𝐇𝐀𝐑𝐄 𝐁𝐘 𝐗𝐄𝐍𝐙",
+      "category": "bebas_share",
+      "sourceType": "web-submit",
+      "submittedBy": "Xen",
+      "capturedAt": "2026-12-23T01:45:17.715Z"
     }
   ]
 }
